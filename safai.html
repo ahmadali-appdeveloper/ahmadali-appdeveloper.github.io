@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Account Deletion — SAFAI</title>
+  <style>
+    :root {
+      --bg: #f5f7f6;
+      --card: #ffffff;
+      --primary: #115740;
+      --accent: #0f9d58;
+      --text: #121a17;
+      --body: #3d4b46;
+      --muted: #64746e;
+      --soft: #eef9f3;
+      --border: #d7e6de;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.68;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(17, 87, 64, 0.06);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--text);
+      border-bottom: 2px solid var(--soft);
+      padding-bottom: 6px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 22px;
+    }
+
+    .highlight {
+      background: var(--soft);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="badge">SAFAI — Trusted Home &amp; Office Cleaning Marketplace</div>
+    <h1>Privacy Policy — SAFAI</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 24, 2026<br />
+      <strong>App Name:</strong> SAFAI<br />
+      <strong>Package Name:</strong> <code>com.ahmad.safai</code>
+    </p>
+
+    <div class="highlight">
+      <strong>Summary:</strong> SAFAI connects customers with verified home and office cleaning professionals. We
+      collect only the information needed to match bookings, display live cleaner arrival while en route, verify
+      service completion with Before/After photos, and keep both customers and cleaners safe. We <strong>never</strong>
+      sell your personal data or show third-party ads.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Account &amp; Profile Details:</strong> Name, phone number, email address, and service address provided during customer sign-in or booking.</li>
+      <li><strong>Cleaner Verification (KYC) Details:</strong> For users who apply as Pro Cleaners, we additionally collect CNIC number, optional driving license number, emergency contact details, and payout account/IBAN details for safety, identity verification, and settlement.</li>
+      <li><strong>Location Data (Foreground Only):</strong>
+        <ul>
+          <li><em>Customers:</em> Used when pinning your cleaning address on the map. We do not track customers in the background.</li>
+          <li><em>Cleaners:</em> Used while going online, while actively en route to a job (foreground only) to share arrival progress with the customer, and as a one-time GPS check at job check-in/check-out.</li>
+        </ul>
+      </li>
+      <li><strong>Photos &amp; Camera:</strong> Cleaners capture Before and After photos at job start and completion for service quality and dispute protection. Customers may optionally upload a payment receipt screenshot.</li>
+      <li><strong>In-App Messages, Ratings &amp; Support Tickets:</strong> Chat messages exchanged between a customer and their assigned cleaner for a booking, star ratings/reviews, and dispute reports.</li>
+      <li><strong>Push Notification Token:</strong> Device push token solely to send booking status notifications.</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>Match customers with nearby verified cleaning professionals and calculate transparent hourly invoices.</li>
+      <li>Display live cleaner arrival on the map while a job is en route and enable in-app chat/call between booking participants.</li>
+      <li>Verify identity (KYC), prevent fraud, and resolve customer or cleaner disputes fairly.</li>
+      <li>Track cleaner wallet balances and platform fee deductions.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Service Providers</h2>
+    <p>
+      We do <strong>not</strong> sell your personal information and do <strong>not</strong> share data with third-party
+      advertising networks. We share limited data strictly as needed to operate SAFAI:
+    </p>
+    <ul>
+      <li><strong>Between Matched Participants:</strong> Once a cleaner accepts a booking, the customer and cleaner can see each other's name, contact number, cleaning address, and booking chat.</li>
+      <li><strong>Infrastructure Providers:</strong> SAFAI uses <strong>Supabase</strong> (PostgreSQL database, authentication, realtime updates, and file storage) and <strong>Google Maps</strong> (map display and geocoding). All data in transit is encrypted via HTTPS/TLS.</li>
+    </ul>
+
+    <h2>4. Data Security &amp; Retention</h2>
+    <p>
+      All communication between the SAFAI app and our cloud servers is encrypted in transit using HTTPS/TLS, and database
+      access is protected with Row-Level Security (RLS). We retain account and booking records only as long as needed to
+      provide the service, handle disputes, and comply with legal obligations.
+    </p>
+
+    <h2>5. Age Requirement</h2>
+    <p>
+      SAFAI is a home and commercial service marketplace intended for adults (ages 18+). We do not knowingly collect
+      personal information from children under 13.
+    </p>
+
+    <h2 id="delete-account">6. Account &amp; Data Deletion</h2>
+    <p>
+      You may request permanent deletion of your SAFAI account and associated personal data (profile, phone number,
+      address, KYC info, chat history, and uploaded photos) at any time:
+    </p>
+    <ul>
+      <li>Send an email to <a href="mailto:ahmad.ali.schuja@gmail.com?subject=SAFAI%20Account%20Deletion%20Request">ahmad.ali.schuja@gmail.com</a> with the subject <strong>"SAFAI Account Deletion Request"</strong> and include your registered phone number or email address.</li>
+      <li>We will verify ownership and permanently delete your account and personal data within <strong>7 business days</strong> (excluding minimal transaction records required by law or active unresolved disputes).</li>
+    </ul>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      For privacy questions, support, or data deletion requests, contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:ahmad.ali.schuja@gmail.com">ahmad.ali.schuja@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 SAFAI Cleaning Services. All rights reserved.
+    </footer>
+  </main>
+</body>
+
+</html>
